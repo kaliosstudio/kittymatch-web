@@ -1,0 +1,57 @@
+/* Kitty Match Custom Styles */
+body {
+    font-family: 'Fredoka', sans-serif;
+    background-color: #FFF9F2;
+}
+
+.bg-peach-gradient {
+    background: linear-gradient(135deg, #FCD5AD 0%, #FFB38A 100%);
+}
+
+.bg-lavender-gradient {
+    background: linear-gradient(135deg, #D7B5F5 0%, #B68FE0 100%);
+}
+
+.floating {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.blob {
+    position: absolute;
+    z-index: -1;
+    filter: blur(40px);
+    opacity: 0.5;
+    border-radius: 50%;
+}
+
+.tile-card {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.tile-card:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Custom Scrollbar for a polished look */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #FFF9F2;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FCD5AD;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FFB38A;
+}

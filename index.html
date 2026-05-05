@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitty Match | The Cutest Puzzle Adventure</title>
+    <meta name="description" content="Join the purr-fect puzzle adventure! Match cute kitty tiles, solve challenging levels, and collect adorable cats in Kitty Match.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="overflow-x-hidden text-gray-800">
+    <!-- Background Decor -->
+    <div class="blob w-64 h-64 bg-yellow-200 top-0 -left-20"></div>
+    <div class="blob w-96 h-96 bg-purple-200 bottom-0 -right-20"></div>
+
+    <!-- Navigation -->
+    <nav class="container mx-auto px-6 py-6 flex justify-between items-center relative z-10">
+        <div class="flex items-center space-x-3">
+            <img src="assets/ic_launcher-playstore.png" alt="Kitty Match Logo" class="w-12 h-12 rounded-xl shadow-lg">
+            <span class="text-2xl font-bold tracking-tight text-orange-600">Kitty Match</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#features" class="hover:text-orange-500 transition">Features</a>
+            <a href="#gameplay" class="hover:text-orange-500 transition">Gameplay</a>
+            <a href="privacy.html" class="hover:text-orange-500 transition">Privacy</a>
+        </div>
+        <a href="#" class="bg-orange-500 text-white px-6 py-2 rounded-full font-bold shadow-lg hover:bg-orange-600 transition transform hover:scale-105">Download</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container mx-auto px-6 pt-12 pb-24 flex flex-col md:flex-row items-center relative">
+        <div class="md:w-1/2 text-center md:text-left z-10">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                The Most <span class="text-orange-500">Purr-fect</span> <br>Puzzle Game!
+            </h1>
+            <p class="text-xl text-gray-600 mb-10 max-w-lg">
+                Match adorable kitty tiles, unlock cute new cats, and clear challenging levels in this relaxing yet addictive puzzle adventure.
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                <a href="#" class="transition transform hover:-translate-y-1 hover:scale-105">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" class="h-14">
+                </a>
+                <a href="#" onclick="showComingSoon(event)" class="transition transform hover:-translate-y-1 hover:scale-105">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" class="h-14">
+                </a>
+            </div>
+        </div>
+        <div class="md:w-1/2 mt-16 md:mt-0 relative">
+            <div class="floating">
+                <img src="assets/hero.png" alt="Kitty Match Gameplay" class="w-full max-w-lg mx-auto rounded-[3rem] shadow-2xl border-8 border-white">
+            </div>
+            <!-- Decorative Tiles -->
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-white p-2 rounded-2xl shadow-xl transform rotate-12 floating" style="animation-delay: 0.5s">
+                <img src="assets/ic_launcher-playstore.png" class="w-full h-full rounded-xl">
+            </div>
+            <div class="absolute -bottom-10 -left-10 w-24 h-24 bg-white p-2 rounded-2xl shadow-xl transform -rotate-12 floating" style="animation-delay: 1.2s">
+                <img src="assets/ic_launcher-playstore.png" class="w-full h-full rounded-xl">
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Why You'll Love It</h2>
+                <div class="w-24 h-2 bg-orange-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-peach-gradient p-10 rounded-[2rem] text-center shadow-lg transform transition hover:-translate-y-2">
+                    <div class="bg-white w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-md text-3xl">🐾</div>
+                    <h3 class="text-2xl font-bold mb-4 text-orange-900">Cute Kitties</h3>
+                    <p class="text-orange-800">Dozens of unique, hand-drawn cats to match and collect as you progress.</p>
+                </div>
+                <div class="bg-lavender-gradient p-10 rounded-[2rem] text-center shadow-lg transform transition hover:-translate-y-2">
+                    <div class="bg-white w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-md text-3xl">🧩</div>
+                    <h3 class="text-2xl font-bold mb-4 text-purple-900">Relaxing Puzzles</h3>
+                    <p class="text-purple-800">Classic tile matching mechanics with a modern, adorable twist.</p>
+                </div>
+                <div class="bg-blue-100 p-10 rounded-[2rem] text-center shadow-lg transform transition hover:-translate-y-2">
+                    <div class="bg-white w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-md text-3xl">🏆</div>
+                    <h3 class="text-2xl font-bold mb-4 text-blue-900">Challenging Levels</h3>
+                    <p class="text-blue-800">Over 500+ levels to test your matching skills and keep you entertained.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gameplay Preview -->
+    <section id="gameplay" class="py-24 bg-orange-50">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <div class="grid grid-cols-3 gap-4 max-w-md mx-auto">
+                    <!-- Simulated Game Grid -->
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md bg-orange-200 ring-4 ring-orange-500"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                    <div class="tile-card bg-white p-2 rounded-2xl shadow-md"><img src="assets/ic_launcher-playstore.png" class="rounded-xl"></div>
+                </div>
+            </div>
+            <div class="md:w-1/2 md:pl-16">
+                <h2 class="text-4xl font-bold mb-6">Simple to Play, <br>Hard to Put Down</h2>
+                <p class="text-lg text-gray-600 mb-8">
+                    Just tap three identical tiles to clear them from the board. But be careful – your tray only has limited space! Plan your moves and clear the board to win.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center text-orange-700 font-medium">
+                        <span class="mr-3 bg-orange-200 p-1 rounded-full text-xs">✓</span> No time limits - play at your own pace
+                    </li>
+                    <li class="flex items-center text-orange-700 font-medium">
+                        <span class="mr-3 bg-orange-200 p-1 rounded-full text-xs">✓</span> Powerful boosters to help you clear hard levels
+                    </li>
+                    <li class="flex items-center text-orange-700 font-medium">
+                        <span class="mr-3 bg-orange-200 p-1 rounded-full text-xs">✓</span> Offline mode - play anywhere, anytime
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-3 mb-8">
+                <img src="assets/ic_launcher-playstore.png" alt="Logo" class="w-10 h-10 rounded-lg">
+                <span class="text-xl font-bold">Kitty Match</span>
+            </div>
+            <p class="text-gray-400 mb-8">Made with ❤️ for cat lovers around the world.</p>
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="#" class="text-gray-400 hover:text-white transition">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2024 Kalios Studio. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Coming Soon Modal -->
+    <div id="comingSoonModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-[2rem] p-8 max-w-sm w-full mx-4 transform scale-95 transition-transform duration-300 text-center shadow-2xl relative">
+            <button onclick="hideComingSoon()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="text-5xl mb-4">🍎</div>
+            <h3 class="text-2xl font-bold mb-2 text-orange-600">Coming Soon!</h3>
+            <p class="text-gray-600 mb-6">We're working hard to bring Kitty Match to the App Store. Stay tuned!</p>
+            <button onclick="hideComingSoon()" class="bg-orange-500 text-white px-6 py-2 rounded-full font-bold hover:bg-orange-600 transition w-full">Got it!</button>
+        </div>
+    </div>
+
+    <script>
+        // Modal functions
+        const modal = document.getElementById('comingSoonModal');
+        const modalContent = modal.querySelector('div');
+
+        function showComingSoon(e) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+            // Trigger reflow
+            void modal.offsetWidth;
+            modal.classList.remove('opacity-0');
+            modalContent.classList.remove('scale-95');
+        }
+
+        function hideComingSoon() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Close on backdrop click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                hideComingSoon();
+            }
+        });
+
+        // Simple animation trigger for scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('onclick')) return; // Skip if it has an onclick (like our modal button)
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
